@@ -165,7 +165,7 @@ function showResultModal() {
                         <strong>오답 분석</strong>과 <strong>맞춤형 시스템 안내</strong>를 위해<br/>
                         아래 정보를 입력해 주세요.
                     </p>
-                    <div id="contactForm" class="contact-form">
+                    <div id="contactForm" class="contact-form" data-clarity-mask="true">
                         <div style="margin-bottom:16px">
                             <label for="userName" style="display:block;font-weight:600;margin-bottom:6px">
                                 이름 <span style="color:#ef4444">*</span>
